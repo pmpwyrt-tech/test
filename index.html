@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コーヒーハウス 珈人 (かじん) | 愛媛県松山市保免中の自家焙煎珈琲と純喫茶</title>
+  
+  <!-- SEO & OGP Meta Tags -->
+  <meta name="description" content="愛媛県松山市保免中にある自家焙煎珈琲の喫茶店「コーヒーハウス 珈人（かじん）」。熟練の技が光る深煎り珈琲、名物自家製ビーフカレー、手作りパンプキンケーキ、12時までのモーニングを、アンティークで落ち着いた純喫茶空間でお楽しみいただけます。">
+  <meta name="keywords" content="珈人, コーヒーハウス珈人, 松山 喫茶店, 松山 カフェ, 保免中, 自家焙煎珈琲, 深煎り珈琲, 松山 カレー, モーニング, パンプキンケーキ">
+  <meta name="author" content="コーヒーハウス 珈人">
+  
+  <meta property="og:title" content="コーヒーハウス 珈人 (かじん) | 松山市保免中">
+  <meta property="og:description" content="深煎りの薫香と、静かな時間に浸る。愛媛県松山市保免中の自家焙煎喫茶店「珈人」。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero_interior.jpg">
+  <meta property="og:locale" content="ja_JP">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Libraries Stylesheets (CDN) -->
+  <!-- 1. Swiper CSS (カルーセル・スライダー) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- 2. GLightbox CSS (高画質写真拡大モーダル) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <!-- 3. AOS CSS (スクロール連動アニメーション) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Custom Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "コーヒーハウス 珈人",
+    "image": "images/hero_interior.jpg",
+    "telephone": "089-974-3970",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "保免中2丁目4-14",
+      "addressLocality": "松山市",
+      "addressRegion": "愛媛県",
+      "postalCode": "790-0042",
+      "addressCountry": "JP"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.816384,
+      "longitude": 132.745701
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    "servesCuisine": "Coffee, Japanese Kissaten, Curry, Homemade Cakes",
+    "priceRange": "¥¥"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" aria-label="珈人 トップへ">
+        <span class="logo-main">珈人</span>
+        <span class="logo-sub">Coffee House Kojin</span>
+      </a>
+
+      <!-- リアルタイム営業中判定インジケーター -->
+      <div class="header-status" id="headerStatus">
+        <span class="status-dot"></span>
+        <span class="live-status-text">確認中...</span>
+      </div>
+
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#concept" class="nav-link">こだわり</a></li>
+          <li><a href="#pickup" class="nav-link">おすすめ</a></li>
+          <li><a href="#menu" class="nav-link">お品書き</a></li>
+          <li><a href="#gallery" class="nav-link">店内ギャラリー</a></li>
+          <li><a href="#info" class="nav-link">店舗情報・地図</a></li>
+          <li>
+            <a href="tel:0899743970" class="nav-tel-btn" aria-label="電話をかける 089-974-3970">
+              <i data-lucide="phone" class="btn-icon"></i>
+              <span>089-974-3970</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開閉" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-container">
+      <img src="images/hero_interior.jpg" alt="落ち着いた照明と調度品が広がる珈人の店内" class="hero-bg-image">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+      <span class="hero-badge">Deep Roast Coffee & Classic Kissaten</span>
+      <h1 class="hero-catchphrase">深煎りの薫香と、<br>静かな時間に浸る。</h1>
+      <p class="hero-desc">
+        愛媛県松山市保免中。自家焙煎の深煎り珈琲と、<br>
+        時を忘れる落ち着いたアンティークな空間でお迎えいたします。
+      </p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">
+          <span>お品書きを見る</span>
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+        <a href="#info" class="btn btn-outline">
+          <i data-lucide="map-pin" class="btn-icon"></i>
+          <span>店舗情報・アクセス</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONCEPT & STORY SECTION
+       ========================================== -->
+  <section class="section concept-section" id="concept">
+    <div class="container">
+      <div class="concept-grid">
+        <div class="concept-images-wrap" data-aos="fade-right" data-aos-duration="800">
+          <div class="concept-img-card primary-img">
+            <img src="images/concept_barrels.jpg" alt="店内に並ぶ珈琲豆の樽と水出し器具">
+          </div>
+          <div class="concept-img-card secondary-img">
+            <img src="images/concept_interior.jpg" alt="大理石と木目が調和する落ち着いた客席">
+          </div>
+          <div class="concept-deco-border"></div>
+        </div>
+
+        <div class="concept-text" data-aos="fade-left" data-aos-duration="800">
+          <span class="section-subtitle">Our Philosophy</span>
+          <h2 class="concept-tagline">
+            一粒一粒を見極めた自家焙煎。<br>
+            珈琲本来のコクと深み。
+          </h2>
+          <p class="concept-p">
+            愛媛県松山市保免中の住宅街に静かに佇む「コーヒーハウス 珈人（かじん）」。<br>
+            扉を開けると広がるのは、豊かな珈琲の香りと、どこか懐かしく温かいアンティークな空間です。
+          </p>
+          <p class="concept-p">
+            当店では厳選した生豆を店内で自家焙煎し、豆の持つ甘みと奥深いコクを最大限に引き出す「深煎り」を中心にご提供。一杯ずつ真心を込めて丁寧に淹れる珈琲とともに、日常の喧騒から解き放たれる贅沢なひとときをお過ごしください。
+          </p>
+
+          <div class="concept-features">
+            <div class="feature-item">
+              <div class="feature-icon-box">
+                <i data-lucide="coffee"></i>
+              </div>
+              <div>
+                <h3 class="feature-title">こだわりの自家焙煎・深煎り</h3>
+                <p class="feature-desc">芳醇なアロマと雑味のない澄んだ苦味。珈琲通も唸る一杯です。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon-box">
+                <i data-lucide="sparkles"></i>
+              </div>
+              <div>
+                <h3 class="feature-title">落ち着きのクラシック空間</h3>
+                <p class="feature-desc">木目調のボックス席やステンドグラスの温かな灯火が心地よい時間を作ります。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PICK UP / SPECIALTIES (Swiper.js Slider)
+       ========================================== -->
+  <section class="section pickup-section" id="pickup">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Specialties</span>
+        <h2 class="section-title">珈人のおすすめ名物</h2>
+        <p class="section-desc">創業以来愛され続ける看板料理と、至極のドリンクメニュー。</p>
+      </div>
+
+      <!-- Swiper Slider Container -->
+      <div class="swiper pickup-swiper" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper-wrapper">
+          
+          <!-- Slide 1: カレー -->
+          <div class="swiper-slide">
+            <div class="pickup-card">
+              <div class="pickup-img-box">
+                <span class="pickup-badge">看板人気</span>
+                <a href="images/menu_curry.jpg" class="glightbox" data-gallery="pickup" data-title="自家製 ビーフカレー" data-description="じっくり煮込んだ柔らかな牛肉とコク深いスパイスが絶品。">
+                  <img src="images/menu_curry.jpg" alt="珈人名物の自家製ビーフカレー">
+                </a>
+              </div>
+              <div class="pickup-info">
+                <div class="pickup-header">
+                  <h3 class="pickup-title">自家製 ビーフカレー</h3>
+                  <span class="pickup-price">¥850</span>
+                </div>
+                <p class="pickup-desc">スパイスの芳醇な香りと、じっくり時間をかけて煮込んだ牛肉の旨味が溶け込んだ自慢の一皿。深煎り珈琲との相性も抜群です。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: モーニング -->
+          <div class="swiper-slide">
+            <div class="pickup-card">
+              <div class="pickup-img-box">
+                <span class="pickup-badge">12:00まで</span>
+                <a href="images/menu_morning.jpg" class="glightbox" data-gallery="pickup" data-title="モーニングサービス" data-description="厚切りトースト、サラダ、ヨーグルトと淹れたて珈琲のセット。">
+                  <img src="images/menu_morning.jpg" alt="モーニングセット">
+                </a>
+              </div>
+              <div class="pickup-info">
+                <div class="pickup-header">
+                  <h3 class="pickup-title">モーニングサービス</h3>
+                  <span class="pickup-price">お好きなドリンク代 + ¥300</span>
+                </div>
+                <p class="pickup-desc">香ばしく焼き上げた厚切りバタートーストに、ポテトサラダ・ヨーグルトが付いた充実の朝時間セット。（10:00〜12:00限定）</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: パンプキンケーキ -->
+          <div class="swiper-slide">
+            <div class="pickup-card">
+              <div class="pickup-img-box">
+                <span class="pickup-badge">自家製スイーツ</span>
+                <a href="images/menu_pumpkin_cake.jpg" class="glightbox" data-gallery="pickup" data-title="自家製 パンプキンケーキ" data-description="かぼちゃの自然な甘みとなめらかなプリン風の舌触り。">
+                  <img src="images/menu_pumpkin_cake.jpg" alt="自家製パンプキンケーキ">
+                </a>
+              </div>
+              <div class="pickup-info">
+                <div class="pickup-header">
+                  <h3 class="pickup-title">自家製 パンプキンケーキ</h3>
+                  <span class="pickup-price">¥500</span>
+                </div>
+                <p class="pickup-desc">かぼちゃ本来の濃厚な風味とやさしい甘さを閉じ込めた手作りケーキ。ビターな深煎りブレンドと最高のペアリングです。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4: アレンジカプチーノ -->
+          <div class="swiper-slide">
+            <div class="pickup-card">
+              <div class="pickup-img-box">
+                <span class="pickup-badge">アレンジ珈琲</span>
+                <a href="images/menu_cappuccino.jpg" class="glightbox" data-gallery="pickup" data-title="シナモンカプチーノ" data-description="シナモンスティックを添えた香り高い特別な一杯。">
+                  <img src="images/menu_cappuccino.jpg" alt="シナモンカプチーノ">
+                </a>
+              </div>
+              <div class="pickup-info">
+                <div class="pickup-header">
+                  <h3 class="pickup-title">シナモン カプチーノ</h3>
+                  <span class="pickup-price">¥650</span>
+                </div>
+                <p class="pickup-desc">クリーミーなミルクフォームにシナモンパウダーと本物のシナモンスティックを添えた、贅沢で優雅な香りのカプチーノ。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 5: チーズケーキ -->
+          <div class="swiper-slide">
+            <div class="pickup-card">
+              <div class="pickup-img-box">
+                <span class="pickup-badge">定番人気</span>
+                <a href="images/menu_cheesecake.jpg" class="glightbox" data-gallery="pickup" data-title="手作り ベイクドチーズケーキ" data-description="しっとりと濃厚なチーズのコク。">
+                  <img src="images/menu_cheesecake.jpg" alt="手作りベイクドチーズケーキ">
+                </a>
+              </div>
+              <div class="pickup-info">
+                <div class="pickup-header">
+                  <h3 class="pickup-title">手作り ベイクドチーズケーキ</h3>
+                  <span class="pickup-price">¥500</span>
+                </div>
+                <p class="pickup-desc">上質なクリームチーズを贅沢に使用し、しっとり焼き上げたクラシックなチーズケーキ。ケーキセット（ドリンクとセットで50円引）も人気。</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slider Pagination & Navigation -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev" aria-label="前へ"></div>
+        <div class="swiper-button-next" aria-label="次へ"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MENU SECTION
+       ========================================== -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Menu</span>
+        <h2 class="section-title">お品書き</h2>
+        <p class="section-desc">一杯ずつ心を込めて淹れる珈琲と、手作りの味をお届けします。</p>
+      </div>
+
+      <!-- Menu Category Tabs -->
+      <div class="menu-tabs" data-aos="fade-up" data-aos-delay="100">
+        <button class="tab-btn active" data-target="coffee">珈琲・お飲み物</button>
+        <button class="tab-btn" data-target="food">名物・お食事</button>
+        <button class="tab-btn" data-target="morning">モーニング</button>
+        <button class="tab-btn" data-target="sweets">手作りスイーツ</button>
+      </div>
+
+      <!-- Tab 1: Coffee & Drinks -->
+      <div class="menu-category-panel active" id="category-coffee">
+        <div class="menu-list-grid" data-aos="fade-up">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">珈人ブレンド <span class="menu-item-tag">看板</span></div>
+              <div class="menu-item-desc">厳選豆の深煎り焙煎。酸味が少なく、香ばしい香りと重厚なコクが際立つ自慢の一杯。</div>
+            </div>
+            <div class="menu-item-price">¥550</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">ストレート珈琲（各種）</div>
+              <div class="menu-item-desc">マンデリン、キリマンジャロ、コロンビアなど各産地の個性を引き出しました。</div>
+            </div>
+            <div class="menu-item-price">¥600〜</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">シナモン カプチーノ <span class="menu-item-tag">おすすめ</span></div>
+              <div class="menu-item-desc">シナモンスティックを添えた、甘くスパイシーな香りが広がる特別なカプチーノ。</div>
+            </div>
+            <div class="menu-item-price">¥650</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">チョコレート カプチーノ</div>
+              <div class="menu-item-desc">削りチョコレートをたっぷりとトッピングした濃厚で贅沢なアレンジ珈琲。</div>
+            </div>
+            <div class="menu-item-price">¥650</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">アイスコーヒー</div>
+              <div class="menu-item-desc">深煎り豆を急冷し、キレのある苦味と芳醇なアロマを閉じ込めました。</div>
+            </div>
+            <div class="menu-item-price">¥580</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">カフェ・オ・レ</div>
+              <div class="menu-item-desc">深煎り珈琲とまろやかなミルクが織りなす優しい味わい。</div>
+            </div>
+            <div class="menu-item-price">¥600</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">リキュールコーヒー（各種）</div>
+              <div class="menu-item-desc">大人の香りを添えた芳醇なアルコールアレンジ珈琲。</div>
+            </div>
+            <div class="menu-item-price">¥750</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">紅茶・フレッシュジュース各種</div>
+              <div class="menu-item-desc">ダージリン、アールグレイ、果汁の美味しさを活かしたジュース類。</div>
+            </div>
+            <div class="menu-item-price">¥550〜</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Food -->
+      <div class="menu-category-panel" id="category-food">
+        <div class="menu-list-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">自家製 ビーフカレー <span class="menu-item-tag">名物</span></div>
+              <div class="menu-item-desc">じっくり煮込んだ牛肉とスパイスの奥深いコクが自慢。ファンの多い名物料理です。</div>
+            </div>
+            <div class="menu-item-price">¥850</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">カツカレー</div>
+              <div class="menu-item-desc">サクサクのカツを豪快にトッピングした食べ応え抜群のカレー。</div>
+            </div>
+            <div class="menu-item-price">¥1,050</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">ミックスサンドウィッチ</div>
+              <div class="menu-item-desc">玉子、ハム、新鮮野菜を挟んだ純喫茶の王道サンドウィッチ。</div>
+            </div>
+            <div class="menu-item-price">¥700</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">ピザトースト</div>
+              <div class="menu-item-desc">厚切りパンにとろけるチーズと特製具材を乗せて香ばしく焼き上げました。</div>
+            </div>
+            <div class="menu-item-price">¥650</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">厚切りバタートースト</div>
+              <div class="menu-item-desc">バターがジュワッと染み込んだ外サク中フワの厚切りトースト。</div>
+            </div>
+            <div class="menu-item-price">¥450</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Morning -->
+      <div class="menu-category-panel" id="category-morning">
+        <div class="menu-list-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">モーニングサービス <span class="menu-item-tag">10:00〜12:00</span></div>
+              <div class="menu-item-desc">お好きなお飲み物に ＋300円 で、厚切りトースト ＋ ポテトサラダ ＋ ヨーグルトが付きます。</div>
+            </div>
+            <div class="menu-item-price">お飲み物代 + ¥300</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">追加トースト</div>
+              <div class="menu-item-desc">モーニングセットのトースト追加（1枚）</div>
+            </div>
+            <div class="menu-item-price">+ ¥150</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Sweets -->
+      <div class="menu-category-panel" id="category-sweets">
+        <div class="menu-list-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">自家製 パンプキンケーキ <span class="menu-item-tag">名物</span></div>
+              <div class="menu-item-desc">かぼちゃの優しい甘みとなめらかな口どけが人気のオリジナル手作りケーキ。</div>
+            </div>
+            <div class="menu-item-price">¥500</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">手作り ベイクドチーズケーキ <span class="menu-item-tag">人気</span></div>
+              <div class="menu-item-desc">コクのあるチーズとしっとり濃厚な味わいが広がる定番ケーキ。</div>
+            </div>
+            <div class="menu-item-price">¥500</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">珈琲ゼリー（バニラアイス乗せ）</div>
+              <div class="menu-item-desc">ほろ苦い自家製珈琲ゼリーにたっぷりのバニラアイスをトッピング。</div>
+            </div>
+            <div class="menu-item-price">¥550</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">ケーキセット</div>
+              <div class="menu-item-desc">お好きな手作りケーキとお飲み物のご注文で合計から50円引き。</div>
+            </div>
+            <div class="menu-item-price">セット¥50引</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-name">自家製クッキー・焼き菓子</div>
+              <div class="menu-item-desc">テイクアウトやお土産にも喜ばれる手作りクッキー。</div>
+            </div>
+            <div class="menu-item-price">¥350〜</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">※ 価格はすべて税込表記です。仕入れや季節により内容が一部変更となる場合がございます。</p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       GALLERY SECTION (GLightbox & Grid)
+       ========================================== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Gallery</span>
+        <h2 class="section-title">店内の風景とメニュー</h2>
+        <p class="section-desc">写真をクリックすると高画質で拡大してご覧いただけます。</p>
+      </div>
+
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+        
+        <div class="gallery-item">
+          <a href="images/hero_interior.jpg" class="glightbox" data-gallery="gallery" data-title="店内の全景" data-description="木目と大理石、落ち着いた照明が織りなすクラシックな空間。">
+            <img src="images/hero_interior.jpg" alt="店内の全景">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">店内の全景</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/concept_barrels.jpg" class="glightbox" data-gallery="gallery" data-title="自家焙煎豆の木樽と器具" data-description="生豆樽やサイフォン器具が並ぶこだわりの店内風景。">
+            <img src="images/concept_barrels.jpg" alt="珈琲豆の樽と店内">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">自家焙煎の生豆樽</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_curry.jpg" class="glightbox" data-gallery="gallery" data-title="名物 自家製ビーフカレー" data-description="じっくり煮込んだ柔らか牛肉と特製ルーの絶品カレー。">
+            <img src="images/menu_curry.jpg" alt="自家製ビーフカレー">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">自家製ビーフカレー</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_morning.jpg" class="glightbox" data-gallery="gallery" data-title="モーニングセット" data-description="トースト、サラダ、ヨーグルトと深煎り珈琲（12:00まで）。">
+            <img src="images/menu_morning.jpg" alt="モーニングセット">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">モーニングセット</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_pumpkin_cake.jpg" class="glightbox" data-gallery="gallery" data-title="自家製 パンプキンケーキ" data-description="かぼちゃの優しい甘みが広がるオリジナル手作りケーキ。">
+            <img src="images/menu_pumpkin_cake.jpg" alt="自家製パンプキンケーキ">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">パンプキンケーキ</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_cheesecake.jpg" class="glightbox" data-gallery="gallery" data-title="手作りチーズケーキと珈琲" data-description="美しい絵柄のカップで味わう至福のケーキセット。">
+            <img src="images/menu_cheesecake.jpg" alt="チーズケーキと珈琲">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">チーズケーキセット</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_cappuccino.jpg" class="glightbox" data-gallery="gallery" data-title="シナモンカプチーノ" data-description="シナモンスティックが添えられた香り高いカプチーノ。">
+            <img src="images/menu_cappuccino.jpg" alt="シナモンカプチーノ">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">シナモンカプチーノ</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/menu_chococcino.jpg" class="glightbox" data-gallery="gallery" data-title="チョコレートカプチーノ" data-description="削りチョコがたっぷりと乗った贅沢な一杯。">
+            <img src="images/menu_chococcino.jpg" alt="チョコレートカプチーノ">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">チョコレートカプチーノ</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item">
+          <a href="images/shop_exterior.jpg" class="glightbox" data-gallery="gallery" data-title="店舗の外観" data-description="愛媛県松山市保免中。青緑色の瓦屋根が目印の洋館風建築。">
+            <img src="images/shop_exterior.jpg" alt="店舗の外観">
+            <div class="gallery-overlay">
+              <i data-lucide="zoom-in" class="gallery-zoom-icon"></i>
+              <span class="gallery-overlay-caption">店舗外観</span>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INFORMATION & ACCESS SECTION
+       ========================================== -->
+  <section class="section info-section" id="info">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Information & Access</span>
+        <h2 class="section-title">店舗情報・アクセス</h2>
+        <p class="section-desc">皆様のお越しを心よりお待ち申し上げております。</p>
+      </div>
+
+      <div class="info-grid">
+        <!-- 店舗詳細テーブル -->
+        <div class="info-table-card" data-aos="fade-right" data-aos-duration="800">
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th><i data-lucide="coffee" class="table-icon"></i>店名</th>
+                <td><strong>コーヒーハウス 珈人</strong> (かじん)</td>
+              </tr>
+              <tr>
+                <th><i data-lucide="map-pin" class="table-icon"></i>住所</th>
+                <td>
+                  〒790-0042<br>
+                  愛媛県松山市保免中2丁目4-14
+                </td>
+              </tr>
+              <tr>
+                <th><i data-lucide="phone" class="table-icon"></i>電話番号</th>
+                <td>
+                  <a href="tel:0899743970" class="tel-link">
+                    089-974-3970
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <th><i data-lucide="clock" class="table-icon"></i>営業時間</th>
+                <td>
+                  10:00 〜 19:00
+                  <span class="live-status-badge">確認中</span>
+                  <div class="hours-subnote">※モーニングサービス：10:00〜12:00</div>
+                </td>
+              </tr>
+              <tr>
+                <th><i data-lucide="calendar" class="table-icon"></i>定休日</th>
+                <td>毎週日曜日</td>
+              </tr>
+              <tr>
+                <th><i data-lucide="car" class="table-icon"></i>駐車場</th>
+                <td>あり（店舗敷地内に専用駐車場完備）</td>
+              </tr>
+              <tr>
+                <th><i data-lucide="armchair" class="table-icon"></i>お席</th>
+                <td>カウンター席・ゆったりとしたテーブルボックス席（全席禁煙）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Google マップ & アクセスカード -->
+        <div class="map-card" data-aos="fade-left" data-aos-duration="800">
+          <div class="map-wrapper">
+            <iframe 
+              src="https://maps.google.com/maps?q=%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%9D%BE%E5%B1%B1%E5%B8%82%E4%BF%9D%E5%85%8D%E4%B8%AD%EF%BC%92%E4%B8%81%E7%9B%AE%EF%BC%94%E2%88%92%EF%BC%91%EF%BC%94%20%E7%8F%88%E4%BA%BA&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="コーヒーハウス 珈人の所在地マップ">
+            </iframe>
+          </div>
+          <div class="map-actions">
+            <div class="map-address-text">
+              <strong>コーヒーハウス 珈人</strong><br>
+              愛媛県松山市保免中2丁目4-14
+            </div>
+            <a href="https://maps.google.com/?q=愛媛県松山市保免中2丁目4-14+珈人" target="_blank" rel="noopener noreferrer" class="map-btn">
+              <i data-lucide="navigation" class="btn-icon"></i>
+              <span>Google Mapで開く</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">珈人</div>
+      <p class="footer-tagline">Coffee House Kojin - Matsuyama Ehime</p>
+      
+      <div class="footer-links">
+        <a href="#hero">トップ</a>
+        <a href="#concept">こだわり</a>
+        <a href="#pickup">おすすめ</a>
+        <a href="#menu">お品書き</a>
+        <a href="#gallery">ギャラリー</a>
+        <a href="#info">店舗情報・アクセス</a>
+      </div>
+
+      <div class="footer-sns">
+        <a href="https://www.instagram.com/explore/locations/753711993/kohihausu-jia-ren/" target="_blank" rel="noopener noreferrer" class="sns-btn" aria-label="Instagramのスポット情報を見る">
+          <i data-lucide="instagram"></i>
+          <span>Instagram位置情報</span>
+        </a>
+        <a href="https://tabelog.com/ehime/A3801/A380101/38005113/" target="_blank" rel="noopener noreferrer" class="sns-btn" aria-label="食べログ店舗ページを見る">
+          <i data-lucide="utensils"></i>
+          <span>食べログ情報</span>
+        </a>
+      </div>
+
+      <p class="copyright">&copy; 2026 コーヒーハウス 珈人. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       LIBRARIES & SCRIPTS (CDN & Custom JS)
+       ========================================== -->
+  <!-- 1. Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- 2. Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- 3. GLightbox JS -->
+  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+  <!-- 4. AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- 5. Custom App Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
